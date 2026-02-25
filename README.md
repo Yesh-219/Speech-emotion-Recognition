@@ -54,7 +54,7 @@ The model is trained on the **[RAVDESS (Ryerson Audio-Visual Database of Emotion
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/speech-emotion-recognition.git
+git clone https://github.com/Yesh-219/speech-emotion-recognition.git
 cd speech-emotion-recognition
 ```
 
@@ -92,3 +92,4 @@ A local URL will be generated (e.g. `http://127.0.0.1:7860/`). Open it in your b
 
 ## 🤝 Acknowledgments
 This project is completed as a part of the university Department Project curriculum. We acknowledge the authors of the RAVDESS dataset for making the data publicly available for research.
+
